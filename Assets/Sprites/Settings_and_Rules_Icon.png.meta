@@ -1,7 +1,10 @@
 fileFormatVersion: 2
 guid: 25951a714a2b5e74cb93a925a5f46a78
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: 1423840521928366214
+    second: Settings_and_Rules_Icon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -136,10 +139,10 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ce8a7873f38126e4cb773f0737398f50
-      internalID: -1909948180
+      spriteID: 688d85e296f72c310800000000000000
+      internalID: 1423840521928366214
       vertices: []
       indices: 
       edges: []
@@ -160,8 +163,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 71b7bac23aceabc4d9dfb7888a47dbca
-      internalID: -1885382055
+      spriteID: ffc9cc8a772a0894eb137d979e7050f5
+      internalID: 896795627
       vertices: []
       indices: 
       edges: []
@@ -182,8 +185,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0e6a821cedd379c4aaaa024d80504650
-      internalID: 764524436
+      spriteID: 488d65f12e7f07f4aa4614d558f9b62a
+      internalID: 417107425
       vertices: []
       indices: 
       edges: []
@@ -204,8 +207,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 859c6569a29e31a4480b279f81628181
-      internalID: 1980351182
+      spriteID: 8a8d4afe8c0802044880a22f7a23a372
+      internalID: 785848403
       vertices: []
       indices: 
       edges: []
@@ -214,7 +217,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: a378d965d0409084e8d304617d8417ee
+    spriteID: f61257f4da75bd64ba7c04e4526c03fe
     internalID: 0
     vertices: []
     indices: 
@@ -226,10 +229,10 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Settings_and_Rules_Icon_0: -1909948180
-      Settings_and_Rules_Icon_1: -1885382055
-      Settings_and_Rules_Icon_2: 764524436
-      Settings_and_Rules_Icon_3: 1980351182
+      Settings_and_Rules_Icon_0: 1423840521928366214
+      Settings_and_Rules_Icon_1: 896795627
+      Settings_and_Rules_Icon_2: 417107425
+      Settings_and_Rules_Icon_3: 785848403
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
