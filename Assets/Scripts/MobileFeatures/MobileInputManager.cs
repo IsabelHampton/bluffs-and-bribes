@@ -57,7 +57,7 @@ public class MobileInputManager : MonoBehaviour
     }
     public bool CheckForSwipeDown()
     {
-        return CheckForSwipeDirection().x > 0;
+        return CheckForSwipeDirection().y > 0;
     }
 
 }

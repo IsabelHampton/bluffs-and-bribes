@@ -19,7 +19,7 @@ public class DoubleTapArea : MonoBehaviour
         GameManager.OnGameStateChanged += GameManagerOnStateChanged;
 
         RectTransform rectTransform = checkArea.GetComponent<RectTransform>();
-        checkAreaScreenPos = rectTransform.position; // top right corner
+        checkAreaScreenPos = rectTransform.position; // default top right corner
         checkAreaWidth = rectTransform.rect.width;
         checkAreaHeight = rectTransform.rect.height;
 
@@ -41,9 +41,13 @@ public class DoubleTapArea : MonoBehaviour
     }
     private void Update()
     {
+        // Check if active and shouldn't be
         if (checkArea.activeInHierarchy && 
             (GameManager.Instance.State != GameState.PLAYER_TURN || TutorialManager.Instance.isInTutorial))
+        {
             HideArea();
+            return;
+        }
 
         // Only check if area active
         if (!checkArea.activeInHierarchy)
@@ -58,18 +62,20 @@ public class DoubleTapArea : MonoBehaviour
             if (touch.isTap && touch.tapCount > 1 && TouchIsInCheckArea(touch))
             {
                 HideArea();
-                    ActionManager.Instance.PlayerCheck();
-                    Debug.Log("Check complete by double tap");  
+                ActionManager.Instance.PlayerCheck();
+                Debug.Log("Check complete by double tap");  
             }
         }
 
     }
+    // TO DO: CHANGE LOGIC IF PIVOT CHANGES
+    // Pivot now in bottom right
     public bool TouchIsInCheckArea(Touch _touch)
     {
         return _touch.screenPosition.x > checkAreaScreenPos.x - checkAreaWidth &&
                 _touch.screenPosition.x < checkAreaScreenPos.x &&
-                _touch.screenPosition.y > checkAreaScreenPos.y - checkAreaHeight &&
-                _touch.screenPosition.y < checkAreaScreenPos.y;
+                _touch.screenPosition.y > checkAreaScreenPos.y &&
+                _touch.screenPosition.y < checkAreaScreenPos.y + checkAreaHeight;
     }
 
     public void HideArea()
