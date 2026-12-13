@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 public class SceneSwitcher : MonoBehaviour
 {
     float startTime;
-    float lifeTime = 3f;
+    float lifeTime = 6.5f;
     const string sceneName = "SampleScene";
     void Start()
     {
