@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{2646ce78-78d4-47d9-a032-e16f7710ae07}">
+		<property name="assetPath">
+			<value>freesound_community-casino-ambiance-19130.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>24</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>394.80000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{940c1ae4-9a64-4061-8a44-9b3a942de9b0}</destination>
+		</relationship>
+	</object>
+</objects>

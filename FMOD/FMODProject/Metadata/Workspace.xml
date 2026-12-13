@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Workspace" id="{4732ef5f-e81f-47e2-9145-315958909df8}">
+		<property name="builtBanksOutputDirectory">
+			<value>D:/Unity Projects/BrackeysGameJam2026/trust-no-one/FMOD</value>
+		</property>
+		<relationship name="masterEventFolder">
+			<destination>{07b98c35-6a6b-4bb9-9bab-20697d401ac3}</destination>
+		</relationship>
+		<relationship name="masterTagFolder">
+			<destination>{e29a48a5-22d4-4a47-92ef-3eb4e5bc760b}</destination>
+		</relationship>
+		<relationship name="masterEffectPresetFolder">
+			<destination>{ad08a407-522d-47a3-a60e-322b0d4e9fe8}</destination>
+		</relationship>
+		<relationship name="masterParameterPresetFolder">
+			<destination>{1933f24f-3d05-4d3d-bad0-1ae3ab1dd453}</destination>
+		</relationship>
+		<relationship name="masterBankFolder">
+			<destination>{4325f85f-3033-49a4-a7f6-25031f2e5c87}</destination>
+		</relationship>
+		<relationship name="masterSandboxFolder">
+			<destination>{a3e3731d-0bc8-422a-946b-b1fb8c6af2a8}</destination>
+		</relationship>
+		<relationship name="masterAssetFolder">
+			<destination>{940c1ae4-9a64-4061-8a44-9b3a942de9b0}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{f266277c-dc55-4d9f-8f40-8d99e6c31c8d}</destination>
+		</relationship>
+		<relationship name="profilerSessionFolder">
+			<destination>{4f3a1688-f167-40b0-ab51-c673bbd81a8b}</destination>
+		</relationship>
+		<relationship name="platforms">
+			<destination>{ddc570b0-81a2-49f3-9fef-3b9a0323a3dd}</destination>
+		</relationship>
+	</object>
+</objects>

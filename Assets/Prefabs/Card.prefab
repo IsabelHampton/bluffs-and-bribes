@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1465966584932579300}
   - component: {fileID: 8505907820580329273}
   - component: {fileID: 859720161485308869}
+  - component: {fileID: 1106372410379878973}
   m_Layer: 5
   m_Name: Card
   m_TagString: Untagged
@@ -108,4 +109,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c46220bdafbd6fb4eba9c5b67eda4ebd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Card_DOTween
-  cardBack: {fileID: 0}
+--- !u!114 &1106372410379878973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6161507577988030214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1047789129
+      Data2: 1092261141
+      Data3: -587966278
+      Data4: -569506557
+    Path: event:/Card Flip
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20

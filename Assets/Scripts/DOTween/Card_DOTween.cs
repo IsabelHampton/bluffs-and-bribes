@@ -1,4 +1,5 @@
 using DG.Tweening;
+using FMODUnity;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
@@ -36,6 +37,9 @@ public class Card_DOTween : MonoBehaviour
     }
     public IEnumerator RevealCard()
     {
+        // Play flip sound
+        GetComponent<StudioEventEmitter>().Play();
+        // Do animation
         Sequence sequence = DOTween.Sequence();
         sequence.Append(transform.DORotate(new Vector3(transform.rotation.x, 90, transform.rotation.z), dealDuration)
             .SetEase(Ease.InSine));
