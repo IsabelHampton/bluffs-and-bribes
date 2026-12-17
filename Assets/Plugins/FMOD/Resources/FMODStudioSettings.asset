@@ -504,7 +504,7 @@ MonoBehaviour:
   SharedLibraryTimeSinceStart: 0
   CurrentVersion: 131861
   HideSetupWizard: 1
-  LastEventReferenceScanVersion: 131637
+  LastEventReferenceScanVersion: 131861
   Platforms:
   - {fileID: 6593780051048803384}
   - {fileID: -7497205004563702810}
