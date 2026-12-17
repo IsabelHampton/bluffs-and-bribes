@@ -21,6 +21,8 @@ public class AR_Raycasting : MonoBehaviour
     {
         bool planeHit = false;
         hitObjects.Clear(); // Remove objects touched last frame
+
+        // Iterate throug touches to find taps
         foreach(Touch touch in Touch.activeTouches)
         {
             if (touch.isTap)
@@ -29,16 +31,8 @@ public class AR_Raycasting : MonoBehaviour
 
             }
         }
-        //bool planeHit = false;
-        
-        // Check if plane tapped
-        /*foreach (ARRaycastHit hit in hitObjects) 
-        { 
-            if (hit.hitType == UnityEngine.XR.ARSubsystems.TrackableType.Planes)
-            {
-                planeHit = true;
-            }
-        }*/
+
+        // If plane has been tapped spawn table
         if (planeHit && !tableSpawned)
         { 
             Debug.Log($"Planes hit: {hitObjects.Count}, {planeHit}");
@@ -52,9 +46,21 @@ public class AR_Raycasting : MonoBehaviour
 
                 // Plane found - spawn table
                 Instantiate(ARTable, plane.transform.position, plane.transform.rotation);
+
+                // Disable AR components to stop more planes being found
+                raycastManager.SetTrackablesActive(false);
+                planeManager.SetTrackablesActive(false);
+
                 tableSpawned = true;
                 break; // Iterating can stop - found plane to spawn table
             }
         }
+
+        // Disable AR components if table already spawned
+        if (tableSpawned && raycastManager.enabled)
+            raycastManager.enabled = false;
+        if (tableSpawned && planeManager.enabled)
+            planeManager.enabled = false;
+
     }
 }
