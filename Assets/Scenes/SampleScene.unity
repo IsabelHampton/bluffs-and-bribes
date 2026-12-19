@@ -20035,6 +20035,60 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 2f075437c8551a94b9c82c07a9f2b891, type: 3}
   - {fileID: 21300000, guid: 8f12c7575128b414f91955c753592885, type: 3}
   faceDownSprite: {fileID: 21300000, guid: 08449ea0ba0dbf04fb13bc356c3a1933, type: 3}
+  ARcardSprites:
+  - {fileID: 2800000, guid: b32d4b5ed8ac1a142b4e114eebc7b812, type: 3}
+  - {fileID: 2800000, guid: 47c04702a865a0340a27e50b78615ddb, type: 3}
+  - {fileID: 2800000, guid: adfbb99d7127a3241aec45bd559bf7d1, type: 3}
+  - {fileID: 2800000, guid: df7299cb99bd2a74d82c2470a8f0b85b, type: 3}
+  - {fileID: 2800000, guid: b344326f0bc05db40b49403dff7d51dc, type: 3}
+  - {fileID: 2800000, guid: a335e59ee243d664fb4e44ca4cabe818, type: 3}
+  - {fileID: 2800000, guid: 65394e563989a0b4e868550fc08669e5, type: 3}
+  - {fileID: 2800000, guid: 9ce5a3226d9289445a47de0c89317d9c, type: 3}
+  - {fileID: 2800000, guid: b45225917d8466148a57654d251d0ada, type: 3}
+  - {fileID: 2800000, guid: 7eef62bbde0ee0947a6a737b2b00197e, type: 3}
+  - {fileID: 2800000, guid: b73cfb112f40e5b46979406ae74e7038, type: 3}
+  - {fileID: 2800000, guid: b7ce6a0943802294d821c5d040ac74a6, type: 3}
+  - {fileID: 2800000, guid: 43cecbdc1406b684087e5641bc85db6c, type: 3}
+  - {fileID: 2800000, guid: 7029963b9e33085478508f6d58a112ad, type: 3}
+  - {fileID: 2800000, guid: a39caba2a8badd54599df229b9a0d72d, type: 3}
+  - {fileID: 2800000, guid: 0fe3de50525d0fc42a16b6f837cdab8f, type: 3}
+  - {fileID: 2800000, guid: 17bcaa9da664d4244ad72e5edcf7f653, type: 3}
+  - {fileID: 2800000, guid: 4fb3667293cd5b04594e20111d907245, type: 3}
+  - {fileID: 2800000, guid: 1fcccab928c16fe43a8aea463bd2c663, type: 3}
+  - {fileID: 2800000, guid: 6d66f34373d866e46ac33c76e3f98ad4, type: 3}
+  - {fileID: 2800000, guid: 646a9c5d34521b348894c6ce2a7814a9, type: 3}
+  - {fileID: 2800000, guid: b82566899c2e1c243a333a9e541b3ea6, type: 3}
+  - {fileID: 2800000, guid: 97219eb644c565e459d305d3f82dffd1, type: 3}
+  - {fileID: 2800000, guid: 50ccf07aff82eaa4481866d5b3f19439, type: 3}
+  - {fileID: 2800000, guid: 7876203a1c16e084e804aff725dd37f3, type: 3}
+  - {fileID: 2800000, guid: 5005a2c96da414d47b4a916f9f582ab9, type: 3}
+  - {fileID: 2800000, guid: 07364389f54507f43b36970bfa2f1248, type: 3}
+  - {fileID: 2800000, guid: 5c1f7390d8a71f146b20f591fb4f58ee, type: 3}
+  - {fileID: 2800000, guid: d0db57930c7185a44a4a8a4f790e5699, type: 3}
+  - {fileID: 2800000, guid: b1b93c3da29194e4c8f35819dd0d0cb5, type: 3}
+  - {fileID: 2800000, guid: 0f3c9829c63f3bf4390d3505891f3abd, type: 3}
+  - {fileID: 2800000, guid: 23987b227dbeb9e4c8007e617b6333d7, type: 3}
+  - {fileID: 2800000, guid: 492020f9bd0ca16499a51261694047e8, type: 3}
+  - {fileID: 2800000, guid: 06df35bc103bc864b92dfe51aca1a68d, type: 3}
+  - {fileID: 2800000, guid: 61a582aebb281bf49a141f7549d65751, type: 3}
+  - {fileID: 2800000, guid: 1fda9150b8bf98c4c973b83c421ef44d, type: 3}
+  - {fileID: 2800000, guid: 03902ee949b83584fb5089d133627c24, type: 3}
+  - {fileID: 2800000, guid: cc9d0c0353b939b43b91855e91ed2076, type: 3}
+  - {fileID: 2800000, guid: ba86ef166a8f87c4e9e75da9e431dc03, type: 3}
+  - {fileID: 2800000, guid: bec9efc72f5b7e94f9ae17a82094bae6, type: 3}
+  - {fileID: 2800000, guid: 2900260be00cd724eb0e865f9e80f24f, type: 3}
+  - {fileID: 2800000, guid: c4a421bef46229548a22b00e10e4df5c, type: 3}
+  - {fileID: 2800000, guid: f16f47b6c1a2ba34eaf289a0324befeb, type: 3}
+  - {fileID: 2800000, guid: cbd0605d3a6ab37488f74d2420424cb4, type: 3}
+  - {fileID: 2800000, guid: a8f0ed76bc860cd4a81768b8b8db4cfe, type: 3}
+  - {fileID: 2800000, guid: deb320e9a2c172c4d84b1e7e094f8b81, type: 3}
+  - {fileID: 2800000, guid: 25de89c206f7b804bb362e6ea8e93c3f, type: 3}
+  - {fileID: 2800000, guid: 67d62c5f9135cae44806bcdc839849e6, type: 3}
+  - {fileID: 2800000, guid: 37bb83864c5db69478b7b21430180ecb, type: 3}
+  - {fileID: 2800000, guid: a1d2a0893544ee344b31c03c5b3c1c7b, type: 3}
+  - {fileID: 2800000, guid: 2ae477f97177c90428a63f7cff06046b, type: 3}
+  - {fileID: 2800000, guid: f027e58792271f645b10b9c7611ef1ff, type: 3}
+  ARfaceDownSprite: {fileID: 2800000, guid: a4f4dc3e6ac5da946989854478981e54, type: 3}
 --- !u!4 &2026461463
 Transform:
   m_ObjectHideFlags: 0
