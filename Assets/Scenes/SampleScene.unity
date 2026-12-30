@@ -21777,6 +21777,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: -1327698074, guid: a51ccd17f73d81d43a012b7bd278eb07, type: 3}
     - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1858078668}
@@ -21784,6 +21792,30 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 296973356}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnContinueRun
+      objectReference: {fileID: 0}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: LightVibrate
+      objectReference: {fileID: 0}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: StartMenuUI, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: VibrationManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 530815984626272069, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
       propertyPath: m_Sprite
       value: 

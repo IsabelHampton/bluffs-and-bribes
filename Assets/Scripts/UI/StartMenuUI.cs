@@ -84,7 +84,7 @@ public class StartMenuUI : MonoBehaviour
 
         // Set up UI
         startMenuPanel.SetActive(false);
-
+        HandManager.Instance.EnableAllCards();
         tablePanel.SetActive(true);
     }
     public void OnQuit()

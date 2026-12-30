@@ -110,7 +110,13 @@ public class HandManager : MonoBehaviour
                 break;
         }
     }
-
+    public void EnableAllCards()
+    {
+        foreach (Card _card in cardsOnTable)
+        {
+            _card.gameObject.SetActive(true);
+        }
+    }
     private void ResetPlayerHandRanks()
     {
         for (int i = 0; i < playerHands.Length; i++)

@@ -12,7 +12,7 @@ public class SaveManager : MonoBehaviour
     {
         Instance = this;
         saveData = new SaveData();
-        DeleteSave(GetDataPath()); // REMOVE: For testing with no save file
+        //DeleteSave(GetDataPath()); // REMOVE: For testing with no save file
     }
 
     private void OnApplicationPause(bool _pause)
