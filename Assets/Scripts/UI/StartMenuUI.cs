@@ -112,6 +112,6 @@ public class StartMenuUI : MonoBehaviour
         if (SaveManager.Instance == null)
             continueRunButton.interactable = false;
         else
-            continueRunButton.interactable = SaveManager.Instance.ReadSaveData();
+            continueRunButton.interactable = SaveManager.Instance.ReadSaveData() && !TutorialManager.Instance.isInTutorial;
     }
 }

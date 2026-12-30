@@ -10,10 +10,10 @@ public class TutorialManager : MonoBehaviour
     /// Player cards, opponent 1's cards, opponent 2's cards. opponent 3's cards, centre cards
     /// </summary>
 
-    public CardSaveData[] round0CardsOnTable = new CardSaveData[13] // Also set in Inspector
+    public CardSaveData[] round0CardsOnTable = new CardSaveData[13] // VALUES MUST BE CHANGED IN INSPECTOR TO WORK
     {
-        new CardSaveData(14, (int)Suits.DIAMOND, false), //Player
-        new CardSaveData(14, (int)Suits.HEART, false),
+        new CardSaveData(14, (int)Suits.DIAMOND), //Player
+        new CardSaveData(14, (int)Suits.HEART),
         new CardSaveData(8, (int)Suits.SPADE), // Opponent 1
         new CardSaveData(6, (int)Suits.HEART),
         new CardSaveData(3, (int)Suits.CLUB), // Opponent 2
@@ -24,7 +24,7 @@ public class TutorialManager : MonoBehaviour
         new CardSaveData(11, (int)Suits.CLUB),
         new CardSaveData(12, (int)Suits.DIAMOND),
         new CardSaveData(14, (int)Suits.HEART),
-        new CardSaveData(14, (int)Suits.SPADE, false)
+        new CardSaveData(14, (int)Suits.SPADE)
     };
 
     private void Awake()
@@ -45,7 +45,7 @@ public class TutorialManager : MonoBehaviour
     }
     void PlayTutorial()
     {
-        //isInTutorial = true;
+        isInTutorial = true;
         // Set up cards and bets 
 
         // End of tutorial

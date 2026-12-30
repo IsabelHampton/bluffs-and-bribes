@@ -18009,6 +18009,7 @@ GameObject:
   - component: {fileID: 1858078678}
   - component: {fileID: 1858078679}
   - component: {fileID: 1858078680}
+  - component: {fileID: 1858078681}
   m_Layer: 0
   m_Name: UIManager
   m_TagString: Untagged
@@ -18241,6 +18242,19 @@ MonoBehaviour:
   - {fileID: 1910863620}
   - {fileID: 2130455413}
   - {fileID: 1356776204}
+--- !u!114 &1858078681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1858078667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7512948971794724ab60c8183c06c2b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARUI
+  ARModeButton: {fileID: 1919306331}
 --- !u!1001 &1863054604
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18713,10 +18727,10 @@ MonoBehaviour:
   round0CardsOnTable:
   - Value: 14
     Suit: 1
-    FaceDown: 0
+    FaceDown: 1
   - Value: 14
     Suit: 0
-    FaceDown: 0
+    FaceDown: 1
   - Value: 8
     Suit: 3
     FaceDown: 1
@@ -18737,13 +18751,13 @@ MonoBehaviour:
     FaceDown: 1
   - Value: 8
     Suit: 1
-    FaceDown: 0
+    FaceDown: 1
   - Value: 11
     Suit: 2
-    FaceDown: 0
+    FaceDown: 1
   - Value: 12
     Suit: 0
-    FaceDown: 0
+    FaceDown: 1
   - Value: 14
     Suit: 2
     FaceDown: 1
@@ -19055,6 +19069,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1919306331 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 12012308180538203, guid: 3450198d86614274d997cd397d4e8a58, type: 3}
+  m_PrefabInstance: {fileID: 839590353}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!1 &1930957159
 GameObject:
   m_ObjectHideFlags: 0
